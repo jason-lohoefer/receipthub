@@ -45,6 +45,11 @@ nav button {
     padding: 10px;
 }
 
+nav button:hover {
+    background: #ffffff18;
+    border-radius: 6px;
+}
+
 h1 {
     font-size: 30px;
     margin-bottom: 8px;
@@ -101,6 +106,17 @@ p {
     background: white;
     color: #1769bb;
     border: 1px solid #abc7e5;
+}
+
+.btn.small {
+    display: block;
+    margin: 10px 0 0 auto;
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+.btn:hover {
+    filter: brightness(.94);
 }
 
 .btn:focus {
@@ -198,6 +214,32 @@ label {
     background: #fafcff;
 }
 
+.success {
+    background: #e2f5ec;
+    color: #146b48;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.remove {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.remove input {
+    width: auto;
+}
+
+input:focus,
+select:focus,
+button:focus-visible {
+    outline: 3px solid #91c9ff;
+    outline-offset: 2px;
+}
+
 .foot {
     margin: 35px 0;
     color: #748396;
@@ -205,6 +247,7 @@ label {
 }
 
 @media (max-width: 650px) {
+
     .cards,
     .grid,
     .formgrid {
@@ -221,5 +264,13 @@ label {
 
     .logo {
         font-size: 19px;
+    }
+
+    .row {
+        align-items: flex-start;
+    }
+
+    .metric {
+        font-size: 25px;
     }
 }
